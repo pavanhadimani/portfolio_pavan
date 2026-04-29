@@ -4,7 +4,7 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "Pavan Hadimani | Portfolio",
   description:
-    "Personal portfolio of Pavan Hadimani — Full-Stack Developer specialising in React, Next.js and Node.js.",
+    "Personal portfolio of Pavan Hadimani — Full-Stack Developer specializing in React, Next.js and Node.js.",
 };
 
 export default function RootLayout({

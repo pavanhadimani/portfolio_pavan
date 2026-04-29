@@ -26,7 +26,7 @@ const projects: Project[] = [
   {
     title: "NoteFlow",
     description:
-      "A collaborative markdown note-taking app with real-time sync, version history, and AI-powered summarisation. Supports offline editing via service workers.",
+      "A collaborative markdown note-taking app with real-time sync, version history, and AI-powered summarization. Supports offline editing via service workers.",
     tech: ["React", "Node.js", "Socket.io", "MongoDB", "OpenAI API"],
     github: "https://github.com/pavanhadimani",
     demo: "#",
